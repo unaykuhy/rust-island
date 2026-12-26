@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUST ISLAND</title><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="c"></canvas>
+<div id="hud">
+ <div id="quest"><div id="qtitle">RUST ISLAND</div><div id="qobj">Wake up, VOLT</div><div id="qsub"></div></div>
+ <canvas id="minimap" width="190" height="190"></canvas>
+ <div id="zone">Factory Shore</div><div id="route"></div>
+ <div id="counters"></div><div id="prompt"></div><div id="toast"></div>
+ <div id="controls">WASD move · Shift sprint · Space jump · E interact · F vehicle · M map · Esc pause</div>
+ <div id="fps"></div>
+</div>
+<div id="menu"><h1>RUST ISLAND</h1><p>The island robots are running out of power.<br>Wake the six power towers before the Festival of Light.</p>
+<button id="start">Start</button><button id="continue">Continue</button>
+<p class="small">WASD move · Mouse drag look · Wheel zoom · E interact · F vehicle · M map</p></div>
+<div id="dialog" class="hidden"><div id="dname"></div><div id="dtext"></div><div class="small">E / Click to continue</div></div>
+<div id="shop" class="hidden"></div>
+<canvas id="bigmap" class="hidden" width="760" height="560"></canvas>
+<div id="pause" class="hidden"><h2>Paused</h2><button id="resume">Resume</button><button id="reset">Reset save</button></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="src/main.js"></script>
+</body></html>
